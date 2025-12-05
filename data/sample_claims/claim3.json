@@ -1,0 +1,13 @@
+{
+  "claim_id": "CLM-2024-12347",
+  "policy_number": "POL-11111",
+  "policyholder_name": "Amit Patel",
+  "incident_date": "2024-11-28",
+  "incident_type": "Property Damage",
+  "description": "Minor scratch on vehicle door from parking lot incident. Cosmetic damage only, no structural issues. Small dent about 5cm long on driver side door.",
+  "location": "Delhi, NCR",
+  "email": "amit.patel@email.com",
+  "supporting_documents": {
+    "photos": ["photo1.jpg"]
+  }
+}

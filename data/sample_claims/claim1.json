@@ -1,0 +1,16 @@
+{
+  "claim_id": "CLM-2024-12345",
+  "policy_number": "POL-78901",
+  "policyholder_name": "Rajesh Kumar",
+  "incident_date": "2024-11-25",
+  "incident_type": "Auto Accident",
+  "description": "Vehicle collision at intersection of MG Road and Brigade Road, Bangalore. Traveling east when another vehicle ran red light and struck passenger side. Significant damage to right front door, fender, and side mirror. Airbags did not deploy. No injuries but considerable property damage. Police called to scene and filed report. Other driver admitted fault. Two witnesses present who provided statements.",
+  "location": "Bangalore, Karnataka",
+  "email": "rajesh.kumar@email.com",
+  "phone": "+91-98765-43210",
+  "supporting_documents": {
+    "photos": ["photo1.jpg", "photo2.jpg", "photo3.jpg"],
+    "police_report": "police_report_12345.pdf",
+    "witnesses": ["witness1@email.com", "witness2@email.com"]
+  }
+}

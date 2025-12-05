@@ -1,0 +1,15 @@
+{
+  "claim_id": "CLM-2024-12346",
+  "policy_number": "POL-55555",
+  "policyholder_name": "Priya Sharma",
+  "incident_date": "2024-12-01",
+  "incident_type": "Fire",
+  "description": "Electrical fire in kitchen caused by faulty wiring. Fire started around 10 PM. Significant smoke and fire damage to kitchen area, including cabinets, appliances, and part of ceiling. Fire department responded quickly and contained fire. No injuries. Home currently uninhabitable due to smoke damage throughout. Need immediate assessment for repairs and temporary housing.",
+  "location": "Mumbai, Maharashtra",
+  "estimated_amount": 350000,
+  "email": "priya.sharma@email.com",
+  "supporting_documents": {
+    "photos": ["photo1.jpg", "photo2.jpg", "photo3.jpg", "photo4.jpg"],
+    "fire_department_report": "fire_report_12346.pdf"
+  }
+}
